@@ -1,9 +1,9 @@
 # 👋 Hi there, I'm Nilendu Adhikary!
 
 🎓 **3rd Year Undergraduate Student at IIT (BHU), Varanasi**  
-💻 Passionate about **AI/ML**,**Flutter Development** and **Full-Stack Web Development**  
-📱 Currently building offline TTS & translation-based apps, and cloud-integrated mobile dashboards  
-🌐 Working on projects involving **Code-Mix Text Generation**, **Machine Learning Application**, **RNN & NLP**, **TTS(Text to Speech generation)**, and more
+💻 Passionate about **Natural Language Processing**,**Recommender Systems**.
+📱 Currently building offline TTS & translation-based apps, and cloud-integrated mobile dashboards .
+🌐 Working on projects involving **Code-Mix Text Generation**, **Machine Learning Application Like Stock Prediction**, **RNN & NLP**, **TTS(Text to Speech generation)**, and more
 
 ---
 
