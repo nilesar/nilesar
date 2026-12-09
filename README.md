@@ -38,7 +38,7 @@ currently:
 | :--- | :--- | :--- |
 | **Nov 2026 – Present** | **[MemoryStore (MeshGraph)](https://github.com/SilentCoderNil/meshgraph)** *(Go)* | Thread-safe in-memory property graph engine (`sync.RWMutex`, adjacency indexing, BFS/DFS, defensive cloning, cascading deletes, verified with `go test -race`). |
 | **Nov 2026** | **Sentinel MLOps Copilot** *(Python)* | Local root-cause analysis pipeline combining KS-test/PSI drift detection, MLflow, self-healing SQLite agent, and Hybrid RAG (Qdrant + BM25 RRF). |
-| **Oct 2026 – Nov 2026** | **CRAFT-IR & DeepJSCC-RL** *(Research)* | Code-mixed Benglish retrieval pipeline (ColBERT MaxSim + LambdaMART) and RL-powered wavelet semantic communication (35.06 dB AWGN PSNR). |
+| **Oct 2026 – Nov 2026** | **DeepJSCC-RL** *(Research)* | RL-powered wavelet semantic communication (35.06 dB AWGN PSNR). |
 | **May 2026 – Oct 2026** | **Published at ACL LT-EDI & ACM ICMI 2026** | Two peer-reviewed papers on bias-aware RAG generation (`JustGen`) and GATv2 graph reasoning for multimodal memes (`GraphFusion`). |
 | **Jan 2026 – Jun 2026** | **AetherDB** *(C++20, from scratch)* | ~1,800-LOC dependency-free distributed KV & vector DB: LSM-tree, CRC32 WAL, Bloom filters, consistent hashing (64 vnodes), N=3/W=2/R=2 quorum + HLCs. |
 | **Dec 2025 – May 2026** | **AdaptANN** *(C++20, from scratch)* | HNSW vector search with 64B-aligned arena allocator, AVX2/FMA kernels (2.6x speedup), and UCB1 contextual bandit (-25% latency @ equal recall@10). |
