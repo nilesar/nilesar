@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://github.com/SilentCoderNil">
+<a href="https://github.com/nilesar">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Nilendu+Adhikary+%E2%80%94+CSE+%40+IIT+(BHU)+Varanasi;Building+Distributed+Systems+%26+Graph+Engines+(Go+%7C+C%2B%2B20);Empirical+ML+%26+Multimodal+Research+(ACM+ICMI+%7C+ACL+LT-EDI);Learning+Systems+%26+Algorithms+from+First+Principles" alt="Typing SVG" />
 </a>
 
 <p align="center">
   <a href="https://linkedin.com/in/nilendu-adhikary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://scholar.google.com/scholar?q=%22Nilendu+Adhikary%22"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://codeforces.com/profile/nilesar"><img src="https://img.shields.io/badge/Codeforces_Expert_(1715)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <a href="https://codeforces.com/silentcodernil"><img src="https://img.shields.io/badge/Codeforces_Expert_(1715)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
   <a href="mailto:adhikarynilendu73@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
