@@ -36,7 +36,7 @@ currently:
 
 | Period | Milestone | Focus & Key Outcome |
 | :--- | :--- | :--- |
-| **Nov 2026 – Present** | **[MemoryStore (MeshGraph)](https://github.com/SilentCoderNil/meshgraph)** *(Go)* | Thread-safe in-memory property graph engine (`sync.RWMutex`, adjacency indexing, BFS/DFS, defensive cloning, cascading deletes, verified with `go test -race`). |
+| **Nov 2026 – Present** | **[MemoryStore (MeshGraph)](https://github.com/nilesar/meshgraph)** *(Go)* | Thread-safe in-memory property graph engine (`sync.RWMutex`, adjacency indexing, BFS/DFS, defensive cloning, cascading deletes, verified with `go test -race`). |
 | **Nov 2026** | **Sentinel MLOps Copilot** *(Python)* | Local root-cause analysis pipeline combining KS-test/PSI drift detection, MLflow, self-healing SQLite agent, and Hybrid RAG (Qdrant + BM25 RRF). |
 | **Oct 2026 – Nov 2026** | **DeepJSCC-RL** *(Research)* | RL-powered wavelet semantic communication (35.06 dB AWGN PSNR). |
 | **May 2026 – Oct 2026** | **Published at ACL LT-EDI & ACM ICMI 2026** | Two peer-reviewed papers on bias-aware RAG generation (`JustGen`) and GATv2 graph reasoning for multimodal memes (`GraphFusion`). |
@@ -93,7 +93,7 @@ I treat textbooks and papers as build specs—implementing core concepts from sc
 <tr>
 <td width="50%" valign="top">
 
-#### [`MemoryStore (MeshGraph)`](https://github.com/SilentCoderNil/meshgraph) — Go
+#### [`MemoryStore (MeshGraph)`](https://github.com/nilesar/meshgraph) — Go
 Concurrent in-memory property graph engine guarded by `sync.RWMutex` with adjacency indexing, BFS/DFS traversals, monotonic versioning, defensive cloning, cascading deletes, and full `go test -race` compliance.
 
 #### `AetherDB` — C++20
@@ -120,16 +120,16 @@ From-scratch HNSW vector engine with a 64B-aligned arena allocator (524 B/vec), 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SilentCoderNil/SilentCoderNil/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SilentCoderNil/SilentCoderNil/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/SilentCoderNil/SilentCoderNil/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nilesar/nilesar/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nilesar/nilesar/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/nilesar/nilesar/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 <br/>
 
-<a href="https://github.com/SilentCoderNil">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SilentCoderNil&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SilentCoderNil&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+<a href="https://github.com/nilesar">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=nilesar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilesar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </a>
 
 <br/>
