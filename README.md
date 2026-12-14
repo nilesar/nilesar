@@ -19,7 +19,7 @@
 
 ```yaml
 name: Nilendu Adhikary
-education: Integrated Dual Degree (B.Tech + M.Tech), CSE @ IIT (BHU) Varanasi (CPI: 8.41/10)
+education: Integrated Dual Degree (B.Tech + M.Tech), CSE @ IIT (BHU) Varanasi (CPI: 8.44/10)
 focus:
   - Distributed Storage & Concurrent Graph Engines (Go, C++20)
   - Empirical Security, Data Pipelines & Reproducible Analysis (Python)
