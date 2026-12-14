@@ -24,7 +24,7 @@ focus:
   - Distributed Storage & Concurrent Graph Engines (Go, C++20)
   - Empirical Security, Data Pipelines & Reproducible Analysis (Python)
   - Multimodal ML, Graph Reasoning & Low-Resource IR (PyTorch)
-philosophy: "Build it from scratch first — LSM-trees, HNSW, graph stores, transformers — then scale it."
+philosophy: "Build it from scratch first, then scale it."
 currently:
   building: "MeshGraph (MemoryStore) — Concurrent in-memory property graph engine in Go"
   studying: "Designing Data-Intensive Applications (Kleppmann) & Distributed Computing"
