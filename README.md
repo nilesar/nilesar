@@ -134,7 +134,7 @@ From-scratch HNSW vector engine with a 64B-aligned arena allocator (524 B/vec), 
 
 <br/>
 
-<a href="https://github.com/SilentCoderNil">
+<a href="https://github.com/nilesar">
   <img src="https://streak-stats.demolab.com?user=SilentCoderNil&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </a>
 
